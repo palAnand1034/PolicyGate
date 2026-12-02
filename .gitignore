@@ -1,0 +1,33 @@
+# Local environment files (the documented template is safe to commit)
+.env
+.env.*
+!.env.example
+
+# Installed dependencies
+node_modules/
+**/node_modules/
+
+# Build output, coverage, and tool caches
+dist/
+**/dist/
+build/
+**/build/
+out/
+coverage/
+**/coverage/
+.vite/
+**/.vite/
+.cache/
+**/.cache/
+
+# Logs and temporary/editor files
+logs/
+**/logs/
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store

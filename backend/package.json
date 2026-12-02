@@ -1,0 +1,26 @@
+{
+  "name": "@policygate/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed:default-policy": "node scripts/seedDefaultPolicy.js",
+    "test": "vitest run",
+    "evaluate:detection": "node scripts/evaluateDetectors.js",
+    "check": "node --check src/server.js && node --check src/app.js && node --check src/config/env.js && node --check src/modules/policies/policyModel.js && node --check src/modules/policies/policyValidation.js && node --check src/modules/policies/policyService.js && node --check src/modules/policies/policyEngine.js && node --check src/modules/sanitization/sanitizationEngine.js && node --check src/modules/simulation/simulationService.js && node --check src/modules/testBench/testCases.js && node --check src/modules/testBench/testBenchService.js && node --check src/modules/detection/finding.js && node --check src/modules/detection/detectionEngine.js && node --check src/modules/detection/detectors/emailDetector.js && node --check src/modules/detection/detectors/phoneDetector.js && node --check src/modules/detection/detectors/apiKeyDetector.js && node --check src/modules/detection/detectors/passwordDetector.js && node --check src/modules/gateway/gatewayService.js && node --check src/modules/providers/mockProvider.js && node --check src/modules/audit/auditModel.js && node --check src/modules/audit/auditService.js && node --check src/api/controllers/policyController.js && node --check src/api/controllers/detectionController.js && node --check src/api/controllers/gatewayController.js && node --check src/api/controllers/auditController.js && node --check src/api/controllers/simulationController.js && node --check src/api/controllers/testBenchController.js && node --check src/api/routes/policyRoutes.js && node --check src/api/routes/detectionRoutes.js && node --check src/api/routes/gatewayRoutes.js && node --check src/api/routes/auditRoutes.js && node --check src/api/routes/simulationRoutes.js && node --check src/api/routes/testBenchRoutes.js && node --check src/api/middleware/requestId.js && node --check src/api/middleware/validateAuditQuery.js && node --check src/api/middleware/validateDetectionScan.js && node --check src/api/middleware/validateGatewayChat.js && node --check src/api/middleware/validateSimulationRequest.js && node --check src/api/middleware/validateTestBenchRequest.js && node --check scripts/seedDefaultPolicy.js && node --check scripts/evaluateDetectors.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "mongoose": "^8.18.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.4",
+    "vitest": "^3.2.4"
+  }
+}
